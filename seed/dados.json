@@ -1,0 +1,192 @@
+{
+  "sobreMim": {
+    "description": "Desenvolvedora com foco em Engenharia de Dados, Automação de Processos e Desenvolvimento Full Stack. Estudante de Ciência da Computação na UNICID e Campus Expert & AI Ambassador na DIO."
+  },
+
+  "infoCards": [
+    {
+      "title": "LOCALIZAÇÃO",
+      "description": "São Paulo, BR"
+    },
+    {
+      "title": "FOCO ATUAL",
+      "description": "Engenharia de Dados, Automação & Projetos Acadêmicos e Pessoais"
+    },
+    {
+      "title": "DISPONÍVEL PARA",
+      "description": "Colaborações Técnicas, Projetos Open Source e Workshops"
+    }
+  ],
+
+  "skillCategories": [
+    { "name": "Backend" },
+    { "name": "Frontend" },
+    { "name": "Dados & Cloud" },
+    { "name": "Automação & Processos" }
+  ],
+
+  "techCategories": [
+    { "category_name": "Backend" },
+    { "category_name": "Frontend" },
+    { "category_name": "Dados" },
+    { "category_name": "Automação" }
+  ],
+
+  "technologies": [
+    { "name": "Java", "category": "Backend" },
+    { "name": "Spring Boot", "category": "Backend" },
+    { "name": "C / C++", "category": "Backend" },
+    { "name": "Python", "category": "Automação" },
+    { "name": "Angular", "category": "Frontend" },
+    { "name": "TypeScript", "category": "Frontend" },
+    { "name": "SCSS / HTML5", "category": "Frontend" },
+    { "name": "SQL (Oracle, PostgreSQL, MySQL)", "category": "Dados" },
+    { "name": "Databricks & PySpark", "category": "Dados" },
+    { "name": "Power BI & DAX", "category": "Dados" },
+    { "name": "Docker", "category": "Dados" },
+    { "name": "Power Platform (Automate / Apps)", "category": "Automação" },
+    { "name": "Selenium & PyAutoGUI", "category": "Automação" }
+  ],
+
+  "projects": [
+    {
+      "title": "Arquitetura de Banco de Dados Lume-SisGESC",
+      "type": "Dados",
+      "about": "Modelagem de dados relacional e arquitetura Schema/EAV para sistema acadêmico de gestão, com regras de integridade, domain validations e documentação visual estruturada.",
+      "image_url": "URL_DA_IMAGEM_AQUI",
+      "short_description": "Modelagem SQL & EAV (UNICID)",
+      "featured": true,
+      "live_url": null,
+      "repo_url": "https://github.com/Tori24By/data_generation"
+    },
+    {
+      "title": "Simulador de Grafos e Algoritmo Bellman-Ford",
+      "type": "Sites",
+      "about": "Estudo técnico e implementação didática sobre teoria dos grafos, técnicas de relaxamento de arestas e detecção de ciclos negativos utilizando Bellman-Ford.",
+      "image_url": "URL_DA_IMAGEM_AQUI",
+      "short_description": "Teoria dos Grafos & Algoritmos",
+      "featured": true,
+      "live_url": null,
+      "repo_url": "https://github.com/vitoriaboin"
+    },
+    {
+      "title": "Ecosistema PostgreSQL & Auditoria Containerizada",
+      "type": "Dados",
+      "about": "Ambiente local containerizado via Docker Desktop para povoamento de dados de grande escala, stored procedures customizadas e triggers de auditoria programática.",
+      "image_url": "URL_DA_IMAGEM_AQUI",
+      "short_description": "Banco de Dados & Docker",
+      "featured": true,
+      "live_url": null,
+      "repo_url": "https://github.com/vitoriaboin"
+    },
+    {
+      "title": "Portfólio Web Full Stack (Angular & Spring Boot)",
+      "type": "Sites",
+      "about": "Aplicação web responsiva desenvolvida em Angular com SCSS modularizado, integrada a backend Spring Boot REST API e suporte a mídias via Cloudinary.",
+      "image_url": "URL_DA_IMAGEM_AQUI",
+      "short_description": "Aplicação Web Responsiva de uma Adega",
+      "featured": false,
+      "live_url": null,
+      "repo_url": "https://github.com/vitoriaboin"
+    }
+  ],
+
+  "projectTechnologies": [
+    { "project": "Arquitetura de Banco de Dados Lume-SisGESC", "technology": "SQL (Oracle, PostgreSQL, MySQL)" },
+    { "project": "Simulador de Grafos e Algoritmo Bellman-Ford", "technology": "C / C++" },
+    { "project": "Simulador de Grafos e Algoritmo Bellman-Ford", "technology": "Python" },
+    { "project": "Ecosistema PostgreSQL & Auditoria Containerizada", "technology": "SQL (Oracle, PostgreSQL, MySQL)" },
+    { "project": "Ecosistema PostgreSQL & Auditoria Containerizada", "technology": "Docker" },
+    { "project": "Portfólio Web Full Stack (Angular & Spring Boot)", "technology": "Angular" },
+    { "project": "Portfólio Web Full Stack (Angular & Spring Boot)", "technology": "TypeScript" },
+    { "project": "Portfólio Web Full Stack (Angular & Spring Boot)", "technology": "Spring Boot" }
+  ],
+
+  "highlights": [
+    { "description": "Estruturação de schema relacional e modelo EAV para alta flexibilidade de atributos acadêmicos", "project": "Arquitetura de Banco de Dados Lume-SisGESC" },
+    { "description": "Análise teórica e implementação prática do algoritmo Bellman-Ford para grafos com arestas de peso negativo", "project": "Simulador de Grafos e Algoritmo Bellman-Ford" },
+    { "description": "Ambiente SQL isolado em containers Docker para testes de performance e validação de triggers de auditoria", "project": "Ecosistema PostgreSQL & Auditoria Containerizada" },
+    { "description": "Arquitetura limpa com Angular (v12+) e API REST em Spring Boot", "project": "Portfólio Web Full Stack (Angular & Spring Boot)" }
+  ],
+
+  "certificates": [
+    {
+      "category": "DADOS",
+      "title": "Oracle Database SQL",
+      "issuer": "Rocketseat",
+      "start_date": "2026-05-01",
+      "end_date": "2026-05-31",
+      "hours": 30,
+      "credential_url": "https://exemplo.com/certificado-oracle-sql"
+    },
+    {
+      "category": "FINANÇAS",
+      "title": "Certificação CPA-10",
+      "issuer": "ANBIMA",
+      "start_date": "2024-01-01",
+      "end_date": "2024-12-31",
+      "hours": 0,
+      "credential_url": "https://exemplo.com/certificado-cpa10"
+    }
+  ],
+
+  "tags": [
+    { "name": "dados" },
+    { "name": "java" },
+    { "name": "automacao" },
+    { "name": "angular" },
+    { "name": "sql" }
+  ],
+
+  "posts": [
+    {
+      "platform": "Dev.to",
+      "title": "Produtividade Teclado-First: Automação com Markdown e IA no VS Code",
+      "description": "Artigo prático sobre estruturação de workflows diários automatizados e documentação técnica.",
+      "publish_date": "2026-05-15",
+      "url_link": "https://dev.to/vitoriaboin/..."
+    },
+    {
+      "platform": "LinkedIn / DIO",
+      "title": "Workshop Prático de Power BI e Engenharia de DAX no WECTI UNICID",
+      "description": "Resumo e materiais ministrados durante o evento acadêmico de tecnologia na UNICID.",
+      "publish_date": "2026-09-25",
+      "url_link": "https://linkedin.com/in/vitoriaboin/..."
+    }
+  ],
+
+  "postTags": [
+    { "post": "Produtividade Teclado-First: Automação com Markdown e IA no VS Code", "tag": "automacao" },
+    { "post": "Workshop Prático de Power BI e Engenharia de DAX no WECTI UNICID", "tag": "dados" }
+  ],
+
+  "studies": [
+    {
+      "category": "Dados",
+      "title": "Engenharia de Dados & Computação Quântica",
+      "description": "Pipelines de dados, arquiteturas quânticas e modelagem de dados avançada",
+      "percentage_progress": 85
+    },
+    {
+      "category": "Backend",
+      "title": "Arquitetura Spring Ecosystem & C/C++",
+      "description": "Construção de APIs RESTful com Spring Boot e algoritmos de grafos em C/C++",
+      "percentage_progress": 88
+    },
+    {
+      "category": "Automação",
+      "title": "Automação com Python & Power Platform",
+      "description": "Desenvolvimento de scripts em Python e integração de fluxos com Power Automate",
+      "percentage_progress": 80
+    }
+  ],
+
+  "skills": [
+    { "name": "Java & Spring Boot", "percentage": 90, "category": "Backend" },
+    { "name": "SQL & Modelagem de Dados", "percentage": 88, "category": "Dados & Cloud" },
+    { "name": "Python (Pandas / Selenium)", "percentage": 85, "category": "Automação & Processos" },
+    { "name": "Power Platform & RPA", "percentage": 85, "category": "Automação & Processos" },
+    { "name": "Angular & TypeScript", "percentage": 80, "category": "Frontend" },
+    { "name": "Docker", "percentage": 78, "category": "Dados & Cloud" }
+  ]
+}
